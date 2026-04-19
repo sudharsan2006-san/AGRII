@@ -1,0 +1,15 @@
+{
+  "name": "agriai-smart-farming",
+  "version": "1.0.0",
+  "description": "AgriAI – Smart Farming Assistant powered by AI",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.18.2",
+    "nodemailer": "^8.0.4"
+  }
+}
